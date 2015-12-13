@@ -3,7 +3,6 @@
 Сайт:
     Тестовая версия временно тут: http://kkdev-kkcar.tk
     Исходники https://github.com/Garikk/kkcar-masterweb
- 
     Написан на PHP и MySQL
 
 Приложение для Android:
