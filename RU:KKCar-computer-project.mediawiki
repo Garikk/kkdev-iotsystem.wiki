@@ -40,12 +40,12 @@
 |-
 | Сбор данных для сайта
 | Sleep
-| kkcar-plugin-extconnector
+| [[RU:kkcar-plugin-extconnector]]
 | Реализован захват сообщений и структура оброботчиков для передачи во внешнюю систему
 |-
 | Подключение приложения Android через Bluetooth
 | Sleep
-| kkcar-plugin-extconnector
+| [[RU:kkcar-plugin-extconnector]]
 | Пока не реализовано
 |-
 | Управление внешней магнитолой
