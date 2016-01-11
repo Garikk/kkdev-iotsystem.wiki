@@ -1,6 +1,5 @@
 This is the page of my project to create a free universal software platform for cars.
 
-===
 I have old car (Chrysler Concorde II 1999), and I want to integrate modern IT technologies into its interior, without spoiling it.
 
 And i do not have enough money at this time, this introduces the following requirements:
