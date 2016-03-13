@@ -51,7 +51,6 @@
 | [[RU:kkcar-plugin-extconnector]]
 | [[RU:kkcar-plugin-bluetooth]]
 | [[RU:kkcar-androidapp]]
-| Сделано
 |-
 | Управление внешней магнитолой
 | Sleep
