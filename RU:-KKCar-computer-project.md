@@ -60,5 +60,5 @@
 * Обработчик управляющих действий, поддержка нажатия кнопок через rpi gpio
 * Обработчик нажатия кнопок через RS-232
 
-[kkcar-custom-arduino-head]https://github.com/Garikk/kkcar-custom-arduino-head
+[kkcar-custom-arduino-head](https://github.com/Garikk/kkcar-custom-arduino-head)
 * Управляющая прошивка для Arduino для обработки кнопок головной панели магнитолы
