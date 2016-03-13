@@ -23,15 +23,14 @@
 
 Что в данный момент реализовано и планируется к моменту запуска концепта
 
-### Управление питанием контроллера/подключением к интернету в зависимости от состояния авто
-Модули:
+##### Управление питанием контроллера/подключением к интернету в зависимости от состояния авто
 [kkcar-controller](https://github.com/Garikk/kkcar-controller)
 * Основное приложение проекта
 
 [kkcar-kkcontroller-wd](https://github.com/Garikk/kkcar-kkcontroller-wd)
 * Следящий модуль, управляющий подключением к интернету, перезапуском служб и т.п.
 
-### Сбор данных через ODB2, управление авто
+##### Сбор данных через ODB2, управление авто
 Модули:
 [kkcar-kkcar-plugin-odb2](https://github.com/Garikk/kkcar-plugin-odb2)
 * Подключение к авто, сбор данных по протоколу ODB2
@@ -39,25 +38,25 @@
 [kkcar-datadisplay](https://github.com/Garikk/kkcar-plugin-datadisplay)
 * Отображение и вывод данных о параметрах авто на внешний дисплей
 
-### Сбор данных для сайта и приложение для Android
+##### Сбор данных для сайта и приложение для Android
 [kkcar-androidapp](https://github.com/Garikk/kkcar-androidapp)
 * Приложение для Android
 * Отображение выбранных параметров в динамическом режиме
 * Отображение и очистка списка ошибок авто
 
-### Подключение внешнего оборужования через Bluetooth
+##### Подключение внешнего оборудования через Bluetooth
 [kkcar-plugin-extconnector](https://github.com/Garikk/kkcar-plugin-extconnector)
 * Конвертер входящих данных во внутренний формат
 
-[kkcar-plugin-bluetooth]https://github.com/Garikk/kkcar-plugin-bluetooth
+[kkcar-plugin-bluetooth](https://github.com/Garikk/kkcar-plugin-bluetooth)
 * Подключение и менеджмент Bluetooth стройств
 
-### Подключение внешнего дисплея
+##### Подключение внешнего дисплея
 [kkcar-plugin-leddisplay](https://github.com/Garikk/kkcar-plugin-leddisplay)
 * Поддержка двухстрочного текстового дисплея через rpi gpio
 
-### Взаимодействие с панелью магнитолы
-[kkcar-plugin-controls]https://github.com/Garikk/kkcar-plugin-controls
+##### Взаимодействие с панелью магнитолы
+[kkcar-plugin-controls](https://github.com/Garikk/kkcar-plugin-controls)
 * Обработчик управляющих действий, поддержка нажатия кнопок через rpi gpio
 * Обработчик нажатия кнопок через RS-232
 
