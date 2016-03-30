@@ -21,8 +21,11 @@
 * Сотовый Модем 
 * USB Bluetooth адаптер, неизвестно модели
 
+Схема состава по железу:
 ![](https://github.com/Garikk/kkdev-carsystem/blob/master/wikiimages/ReferenceDeviceN1.jpg)
 
+
+Программная структура основной функциональности:
 ![](https://github.com/Garikk/kkdev-carsystem/blob/master/wikiimages/ODBDataStruct.jpg)
 
 
