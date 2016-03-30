@@ -21,6 +21,12 @@
 * Сотовый Модем 
 * USB Bluetooth адаптер, неизвестно модели
 
+![](https://github.com/Garikk/kkdev-carsystem/blob/master/wikiimages/ReferenceDeviceN1.jpg)
+
+![](https://github.com/Garikk/kkdev-carsystem/blob/master/wikiimages/ODBDataStruct.jpg)
+
+
+
 Что в данный момент реализовано и планируется к моменту запуска концепта
 
 ##### Управление питанием контроллера/подключением к интернету в зависимости от состояния авто
