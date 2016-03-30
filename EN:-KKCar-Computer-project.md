@@ -10,7 +10,7 @@ And i do not have enough money at this time, this introduces the following requi
 
 By now, i have:
 
-*   Generic Chrysler multimedia (RBK option), only head and case (with broke display)
+*   Generic Chrysler multimedia (RBK option), only head and case (with OLED display)
 *   Multimedia head device - Alpine
 *   RaspberryPI (broken by now)
 *   Asus EeePC 900 (temporary replace for Raspberry)
