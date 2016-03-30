@@ -19,5 +19,9 @@ By now, i have:
 *   Cerullar 3G modem
 *   USB Bluetooth adapter
 
+=====
 
+Sample device
+
+![](https://github.com/Garikk/kkdev-carsystem/blob/master/wikiimages/ReferenceDeviceN1.jpg)
 
