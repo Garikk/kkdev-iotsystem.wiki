@@ -19,47 +19,5 @@ By now, i have:
 *   Cerullar 3G modem
 *   USB Bluetooth adapter
 
-Concept modules
 
-{| class="wikitable"
-|-
-! Objective
-! State
-! Module
-! Comment
-|-
-| Main program
-| In progress
-| kkcar-controller
-| In development
-|-
-| Collect ODB2 Data
-| Sleep
-| kkcar-plugin-odb2
-| Only plugin struct, wait for car integration
-|-
-| Exchange data from Web site and smartphone
-| Sleep
-| [[RU:kkcar-plugin-extconnector]]
-| Now work redirect messages and internal structs
-|-
-| Connect Android app
-| Sleep
-| [[RU:kkcar-plugin-extconnector]]
-| Wait for BT integration
-|-
-| control external multimedia system
-| Sleep
-| ----
-| ===
-|-
-| Connect external display
-| Ready
-| plugin kkcar-plugin-leddisplay and data collector and manager kkcar-plugin-datadisplay
-| Support text display, menu maker. work only with Rpi GPIO, text console and external (exconnector) displays
-|-
-| Work with custom button panel
-| Ready
-| kkcar-plugin-controls, kkcar-custom-arduino-head
-| Read keys from Rpi GPIO and RS232
-|}
+
