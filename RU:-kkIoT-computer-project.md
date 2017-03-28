@@ -1,8 +1,8 @@
 Привет!
 
-Это страничка моего проекта по созданию универсальной свободной программной платформы для автомобилей.
+Это страничка моего проекта по созданию универсальной свободной программной платформы для интернета вещей
 
-ДА, я прекрасно понимаю что существует Android Auto и целая куча разнокалиберных "автокомпьютеров" заточенных под конкретное проприетарное железо. Однако я не смог найти ни одно достаточно вменяемое решение которое смогло бы решить мою задачу. 
+В качестве концепта системы, в данный момент реализуется подключение моего автомобиля :)
 
 Значит так:
 
@@ -33,41 +33,41 @@
 Что в данный момент реализовано и планируется к моменту запуска концепта
 
 ##### Управление питанием контроллера/подключением к интернету в зависимости от состояния авто
-[kkcar-controller](https://github.com/Garikk/kkcar-controller)
+[kkiot-controller](https://github.com/Garikk/kkiot-controller)
 * Основное приложение проекта
 
-[kkcar-kkcontroller-wd](https://github.com/Garikk/kkcar-kkcontroller-wd)
+[kkiot-kkcontroller-wd](https://github.com/Garikk/kkiot-kkcontroller-wd)
 * Следящий модуль, управляющий подключением к интернету, перезапуском служб и т.п.
 
 ##### Сбор данных через ODB2, управление авто
 Модули:
-[kkcar-kkcar-plugin-odb2](https://github.com/Garikk/kkcar-plugin-odb2)
+[kkiot-plugin-odb2](https://github.com/Garikk/kkiot-plugin-odb2)
 * Подключение к авто, сбор данных по протоколу ODB2
 
-[kkcar-datadisplay](https://github.com/Garikk/kkcar-plugin-datadisplay)
+[kkiot-datadisplay](https://github.com/Garikk/kkiot-plugin-datadisplay)
 * Отображение и вывод данных о параметрах авто на внешний дисплей
 
 ##### Сбор данных для сайта и приложение для Android
-[kkcar-androidapp](https://github.com/Garikk/kkcar-androidapp)
+[kkiot-androidapp](https://github.com/Garikk/kkiot-androidapp)
 * Приложение для Android
 * Отображение выбранных параметров в динамическом режиме
 * Отображение и очистка списка ошибок авто
 
 ##### Подключение внешнего оборудования через Bluetooth
-[kkcar-plugin-extconnector](https://github.com/Garikk/kkcar-plugin-extconnector)
+[kkiot-plugin-extconnector](https://github.com/Garikk/kkiot-plugin-extconnector)
 * Конвертер входящих данных во внутренний формат
 
-[kkcar-plugin-bluetooth](https://github.com/Garikk/kkcar-plugin-bluetooth)
+[kkiot-plugin-bluetooth](https://github.com/Garikk/kkiot-plugin-bluetooth)
 * Подключение и менеджмент Bluetooth стройств
 
 ##### Подключение внешнего дисплея
-[kkcar-plugin-leddisplay](https://github.com/Garikk/kkcar-plugin-leddisplay)
+[kkiot-plugin-leddisplay](https://github.com/Garikk/kkiot-plugin-leddisplay)
 * Поддержка двухстрочного текстового дисплея через rpi gpio
 
 ##### Взаимодействие с панелью магнитолы
-[kkcar-plugin-controls](https://github.com/Garikk/kkcar-plugin-controls)
+[kkiot-plugin-controls](https://github.com/Garikk/kkiot-plugin-controls)
 * Обработчик управляющих действий, поддержка нажатия кнопок через rpi gpio
 * Обработчик нажатия кнопок через RS-232
 
-[kkcar-custom-arduino-head](https://github.com/Garikk/kkcar-custom-arduino-head)
+[kkiot-custom-arduino-head](https://github.com/Garikk/kkiot-custom-arduino-head)
 * Управляющая прошивка для Arduino для обработки кнопок головной панели магнитолы
