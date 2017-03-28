@@ -1,4 +1,4 @@
-This is the page of my project to create a free universal software platform for cars.
+This is the page of my project to create a free universal software IoT platform
 
 I have old car (Chrysler Concorde II 1999), and I want to integrate modern IT technologies into its interior, without spoiling it.
 
