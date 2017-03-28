@@ -1,7 +1,7 @@
-Welcome to the kkdev-carsystem wiki!
+Welcome to the kkdev-iotsystem wiki!
 
 English Project info:
-[[EN: KKCar-Computer-project]]
+[[EN: kkIoT-Computer-project]]
 
 Russian Project info:
-[[RU: KKCar-Computer-project]]
+[[RU: kkIoT-Computer-project]]
